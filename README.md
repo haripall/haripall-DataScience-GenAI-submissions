@@ -5,8 +5,6 @@ This work is released under the MIT License.
 
 # Table of contents
 
-## Table of Contents
-
 ### Week 2 – Data Engineering & Exploratory Data Analysis
 
 - [2.01 – Data and Feature Engineering](./2_01_data_and_feature_engineering_in_pandas_COMPLETED.ipynb)
